@@ -1,0 +1,13 @@
+# .NET build & publish artifacts
+bin/
+obj/
+dist/
+*.user
+*.suo
+.vs/
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
